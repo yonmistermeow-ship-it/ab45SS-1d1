@@ -1,6 +1,6 @@
 # Text, search and homepage fixes, 28 December 2026
 
-Covers items C-4 to C-8, U-6, S-1, S-2, P-2, M-3 and M-4 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Not yet committed or published.
+Covers items C-4 to C-8, U-6, S-1, S-2, P-2, M-3 and M-4 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Published 28 December 2026.
 
 ## What was done
 

@@ -1,6 +1,6 @@
 # Visitor experience, 28 December 2026
 
-Covers items U-1 to U-5 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Not yet committed or published.
+Covers items U-1 to U-5 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Published 28 December 2026.
 
 ## What was done
 

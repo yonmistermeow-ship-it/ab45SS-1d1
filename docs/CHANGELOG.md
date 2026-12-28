@@ -1,12 +1,16 @@
 # Changelog
 
-Changes to the site, newest first. IDs such as G-1 refer to [IMPROVEMENTS.md](IMPROVEMENTS.md).
+Changes to the site, newest first. IDs such as G-1 are the item numbers used in [IMPROVEMENTS.md](IMPROVEMENTS.md), where finished items are deleted. The [logs](logs/) explain them.
 
 Entries up to April 2026 were reconstructed from the Git history on 28 December 2026.
 
 ## Unreleased
 
-In the working folder, not yet committed or published.
+Nothing yet.
+
+## 28 December 2026
+
+Main commit: `10f15e3`.
 
 ### Added
 - Page for the Global Intelligent Robot Development Conference (IRE) 2025: `aib-partner-2025-ire.html`.

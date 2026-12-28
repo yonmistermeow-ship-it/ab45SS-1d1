@@ -1,6 +1,6 @@
 # Gallery and photo fixes, 28 December 2026
 
-Covers items G-1 and P-1 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Not yet committed or published.
+Covers items G-1 and P-1 in [IMPROVEMENTS.md](../IMPROVEMENTS.md). Published 28 December 2026.
 
 ## What was done
 

@@ -1,6 +1,6 @@
 # UX and UI fixes, 28 December 2026
 
-Covers items C-14, U-8 to U-17, P-3 and M-1 in [IMPROVEMENTS.md](../IMPROVEMENTS.md), found in the [UX and UI review](2026-12-28-ux-ui-review.md). Not yet committed or published.
+Covers items C-14, U-8 to U-17, P-3 and M-1 in [IMPROVEMENTS.md](../IMPROVEMENTS.md), found in the [UX and UI review](2026-12-28-ux-ui-review.md). Published 28 December 2026.
 
 ## Results
 
