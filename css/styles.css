@@ -338,3 +338,159 @@ canvas {
   transform: scale(1.05);
 }
 
+/* Brand-coloured buttons */
+.btn-brand,
+.btn-outline-brand:hover,
+.btn-outline-brand:focus-visible {
+  background-color: #c91648;
+  border-color: #c91648;
+  color: #fff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible {
+  background-color: #a3113a;
+  border-color: #a3113a;
+  color: #fff;
+}
+
+.btn-outline-brand {
+  border-color: #c91648;
+  color: #c91648;
+}
+
+/* The open page in the menu */
+.navbar-nav .nav-link.current,
+.dropdown-item.current {
+  color: #c91648;
+}
+
+.navbar-nav .nav-link.current {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.dropdown-item.current:active {
+  color: #fff;
+}
+
+/* Overlap coloured sections by a pixel, so no thin line shows when zoomed */
+.gradient + section.gradient,
+.gradient + script + section.gradient,
+section.gradient + svg {
+  margin-top: -1px;
+}
+
+/* Footer links tall enough to tap */
+footer li a:not(.btn),
+footer p a {
+  display: inline-block;
+  padding: 0.3rem 0;
+}
+
+@media (max-width: 768px) {
+  footer li a:not(.btn),
+  footer p a {
+    padding: 0.6rem 0;
+  }
+}
+
+/* Links to other events at the end of an event page */
+.event-nav {
+  border-top: 1px solid #dee2e6;
+}
+
+.event-nav a:not(.btn) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.event-nav a:not(.btn):hover strong {
+  color: #c91648;
+}
+
+.event-nav small {
+  display: block;
+  color: #6c757d;
+}
+
+/* Enlarged gallery photos */
+#lightboxImage {
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding-top: 1rem;
+  color: #fff;
+}
+
+.lightbox-count {
+  min-width: 5rem;
+  text-align: center;
+}
+
+.lightbox-count:empty {
+  display: none;
+}
+
+.lightbox-btn {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #212529;
+  font-size: 1.2rem;
+}
+
+.lightbox-btn:hover {
+  background: #c91648;
+  color: #fff;
+}
+
+.gallery-thumb:focus-visible {
+  outline: 4px solid #c91648;
+  outline-offset: -4px;
+}
+
+/* Keep the "Who Should Attend" animation from widening the page */
+#who-should-attend {
+  overflow: hidden;
+}
+
+/* Advisory panel, two per row on phones */
+@media (max-width: 576px) {
+  .circular-card {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    aspect-ratio: 1;
+    padding: 0.5rem !important;
+  }
+}
+
+/* Slideshow arrows that show up on any photo */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-size: 50%;
+}
+
+/* For visitors who ask their device for less movement */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-on-load,
+  .fade-in-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

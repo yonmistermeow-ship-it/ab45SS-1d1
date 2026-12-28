@@ -4,7 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIBotics 2022 Go-Digital Series</title>
+  <title>Contact AIBotics</title>
+  <meta name="description" content="Contact AIBotics about speaking, exhibiting, sponsorship, partnership or APARA membership.">
+  <link rel="canonical" href="https://www.aibotics.tech/contact-us.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AIBotics">
+  <meta property="og:title" content="Contact AIBotics">
+  <meta property="og:description" content="Contact AIBotics about speaking, exhibiting, sponsorship, partnership or APARA membership.">
+  <meta property="og:url" content="https://www.aibotics.tech/contact-us.html">
+  <meta property="og:image" content="https://www.aibotics.tech/assets/social/aibotics.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" type="image/png" href="assets/AIBotics_Favicon.png">
@@ -26,48 +37,54 @@
   <section class="py-5 gradient mb-0">
     <div class="container my-5 bg-white text-dark rounded py-5 px-5" style="max-width: 750px;">
       <div class="text-center mb-4">
-        <h3 class="fw-bold">AIBotics Enquiry Form</h3>
+        <h1 class="h3 fw-bold">Contact AIBotics</h1>
         <p class="text-muted">Got questions? Let us know! We'd love to hear from you.</p>
-        <p class="text-muted">secretariat@aibotics.tech</p>
+        <p><a href="mailto:secretariat@aibotics.tech">secretariat@aibotics.tech</a></p>
       </div>
-      <h3 class="text-center mb-4">Contact Us</h3>
       <form action="https://formsubmit.co/secretariat@aibotics.tech" method="POST" class="row g-3" id="contact-form">
 
         <!-- Full Name -->
         <div class="col-md-6">
-          <input type="text" name="Full Name" class="form-control" placeholder="Full Name" required>
+          <label for="full-name" class="form-label">Full name</label>
+          <input type="text" id="full-name" name="Full Name" class="form-control" autocomplete="name" required>
         </div>
 
         <!-- Organization -->
         <div class="col-md-6">
-          <input type="text" name="Organization" class="form-control" placeholder="Organization">
+          <label for="organization" class="form-label">Organization (optional)</label>
+          <input type="text" id="organization" name="Organization" class="form-control" autocomplete="organization">
         </div>
 
         <!-- Email -->
         <div class="col-md-6">
-          <input type="email" name="Email" class="form-control" placeholder="Email" required>
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" name="Email" class="form-control" autocomplete="email" required>
         </div>
 
         <!-- Phone Number -->
         <div class="col-md-6">
-          <input type="text" name="Phone Number" class="form-control" placeholder="Phone Number">
+          <label for="phone" class="form-label">Phone number (optional)</label>
+          <input type="tel" id="phone" name="Phone Number" class="form-control" autocomplete="tel">
         </div>
 
         <!-- Dropdown -->
         <div class="col-12">
-          <select name="Interest" class="form-select" required>
-            <option value="" disabled selected>What Are You Interested To Know?</option>
+          <label for="interest" class="form-label">What are you interested to know?</label>
+          <select id="interest" name="Interest" class="form-select" required>
+            <option value="" disabled selected>Please select</option>
             <option value="Sponsorship">Sponsorship</option>
             <option value="Exhibiting">Exhibiting</option>
             <option value="Speaking">Speaking</option>
             <option value="Partnership">Partnership</option>
+            <option value="APARA Membership">APARA Membership</option>
             <option value="General Inquiry">General Inquiry</option>
           </select>
         </div>
 
         <!-- Message -->
         <div class="col-12">
-          <textarea name="Message" rows="10" class="form-control" placeholder="Your message..." required></textarea>
+          <label for="message" class="form-label">Your message</label>
+          <textarea id="message" name="Message" rows="10" class="form-control" required></textarea>
         </div>
 
         <!-- Terms -->
@@ -75,21 +92,32 @@
           <div class="form-check">
             <input class="form-check-input" type="checkbox" id="terms" required>
             <label class="form-check-label" for="terms">
-              I Accept The Terms and Conditions
+              I agree to AIBotics using my details to respond to my enquiry, as described in the
+              <a href="data-protection-notice.html" target="_blank">Data Protection Notice</a>.
             </label>
           </div>
         </div>
 
-        <!-- Hidden redirect and cc -->
+        <!-- Email subject line and redirect after sending -->
+        <input type="hidden" name="_subject" value="AIBotics website enquiry">
         <input type="hidden" name="_next" value="https://www.aibotics.tech/thank-you.html">
 
         <!-- Submit Button -->
         <div class="col-12 text-center">
-          <button type="submit" class="btn btn-outline-danger px-5 rounded-pill fw-bold">Submit</button>
+          <button type="submit" class="btn btn-brand btn-lg px-5 rounded-pill fw-bold">Submit</button>
         </div>
       </form>
     </div>
   </section>
+
+  <!-- Preselect the topic from links such as contact-us.html?interest=Speaking -->
+  <script>
+    const interestSelect = document.getElementById("interest");
+    const requestedInterest = new URLSearchParams(window.location.search).get("interest");
+    if ([...interestSelect.options].some(option => option.value && option.value === requestedInterest)) {
+      interestSelect.value = requestedInterest;
+    }
+  </script>
 
   <!-- Footer -->
   <div id="footer-container"></div>
@@ -103,6 +131,7 @@
   </script>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script/site.js"></script>
 </body>
 
 </html>

@@ -10,6 +10,9 @@ fetch("footer.html")
     document.getElementById("footer-container").innerHTML = data;
     });
 
+    // Visitors can ask their device for less movement
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     gsap.registerPlugin(ScrollTrigger);
 
     const cards = document.querySelectorAll(".orbit-card");
@@ -17,7 +20,7 @@ fetch("footer.html")
     const centerX = 0;
     const centerY = 0;
 
-    cards.forEach((card, i) => {
+    if (!reduceMotion) cards.forEach((card, i) => {
         const angle = (i / cards.length) * Math.PI * 2;
         const startX = Math.cos(angle) * radius;
         const startY = Math.sin(angle) * radius;
@@ -57,6 +60,13 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById("footer-container").innerHTML = data;
     });
 
+    // SLIDESHOW: no automatic changes for visitors who want less movement
+    if (reduceMotion) {
+        const slideshow = document.getElementById('aiboticsCarousel');
+        slideshow.removeAttribute('data-bs-ride');
+        bootstrap.Carousel.getOrCreateInstance(slideshow, { ride: false }).pause();
+    }
+
     // FADE-IN-ON-SCROLL
     const faders = document.querySelectorAll('.fade-in-up');
     const appearOnScroll = new IntersectionObserver((entries) => {
@@ -83,8 +93,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const cards = document.querySelectorAll('.panel-card');
 
     if (panelSection) {
-    // Maintain min-height
-    panelSection.style.minHeight = panelSection.offsetHeight + 'px';
+    // Maintain min-height, except on phones where it would leave a long gap
+    if (window.innerWidth > 576) panelSection.style.minHeight = panelSection.offsetHeight + 'px';
 
     // Show all cards by default
     cards.forEach(card => card.classList.add('active'));
@@ -106,7 +116,6 @@ document.addEventListener('DOMContentLoaded', () => {
         // Update the neuron background
         const palette = flagColors[filter] || flagColors.DEFAULT;
         const nodeCount = getNodeCountForScreen();
-        clearCanvas('neuronCanvas-2'); // optional cleanup
         setupNeuronCanvas('neuronCanvas-2', Math.floor(nodeCount * 0.7), palette, 'rgba(220,220,220,0.3)');
         });
     });
@@ -114,22 +123,16 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // NEURON PAINTING
 
-    // Reusable canvas at the top level
-    let activeCanvas = null;
-
-    // Destroy old canvas animation (if needed)
-    function clearCanvas(canvasId) {
-    const canvas = document.getElementById(canvasId);
-    if (canvas) {
-        const ctx = canvas.getContext('2d');
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-    }
-    }
+    // How to stop the animation running on each canvas, by canvas id
+    const stopAnimation = {};
 
     function setupNeuronCanvas(canvasId, nodeCount, palette, lineColor = 'rgba(255,255,255,0.1)') {
+    // Stop this canvas's previous animation, so they don't pile up
+    if (stopAnimation[canvasId]) stopAnimation[canvasId]();
+
     const canvas = document.getElementById(canvasId);
     const ctx = canvas.getContext('2d');
-    let width, height;
+    let width, height, frameId;
 
     const nodes = [];
 
@@ -190,8 +193,13 @@ document.addEventListener('DOMContentLoaded', () => {
         ctx.fill();
         });
 
-        requestAnimationFrame(draw);
+        if (!reduceMotion) frameId = requestAnimationFrame(draw);
     }
+
+    stopAnimation[canvasId] = () => {
+        cancelAnimationFrame(frameId);
+        window.removeEventListener('resize', resizeCanvas);
+    };
 
     draw();
     }
