@@ -12,6 +12,7 @@ Nothing yet.
 
 ### Added
 - `404.html`, the page visitors see when an address does not exist. It has the site menu and links to the main pages, and replaces GitHub's own page.
+- `googlee7166ff0dcb6ce21.html`, which verifies the site with Google Search Console. It must stay in place.
 
 ## 28 December 2026
 

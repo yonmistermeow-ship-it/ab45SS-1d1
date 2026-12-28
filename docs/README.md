@@ -19,6 +19,7 @@ Records for the AIBotics Asia website, <https://www.aibotics.tech>.
 - `script/script.js` is used by the homepage only.
 - A gallery photo needs only the `gallery-thumb` class, its `src` and a description. The enlarged view opens the same file.
 - Contact form submissions are sent through FormSubmit to the secretariat mailbox.
+- `googlee7166ff0dcb6ce21.html` proves to Google Search Console who owns the site. Do not delete, rename or edit it, or access to Search Console is lost.
 
 | Pages | Files |
 |---|---|
