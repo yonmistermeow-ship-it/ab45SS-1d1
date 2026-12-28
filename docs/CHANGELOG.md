@@ -8,6 +8,11 @@ Entries up to April 2026 were reconstructed from the Git history on 28 December 
 
 Nothing yet.
 
+## 28 December 2026, second update
+
+### Added
+- `404.html`, the page visitors see when an address does not exist. It has the site menu and links to the main pages, and replaces GitHub's own page.
+
 ## 28 December 2026
 
 Main commit: `10f15e3`.

@@ -22,7 +22,7 @@ Records for the AIBotics Asia website, <https://www.aibotics.tech>.
 
 | Pages | Files |
 |---|---|
-| Main pages | `index.html`, `about.html`, `contact-us.html`, `thank-you.html`, `data-protection-notice.html` |
+| Main pages | `index.html`, `about.html`, `contact-us.html`, `thank-you.html`, `data-protection-notice.html`, `404.html` (shown for wrong addresses) |
 | AIBotics events | `aibotics-YEAR.html` |
 | Go-Digital webinars | `go-digital-YEAR.html` |
 | Partner events by year | `aib-partner-YEAR.html` |
