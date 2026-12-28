@@ -19,6 +19,8 @@ Records for the AIBotics Asia website, <https://www.aibotics.tech>.
 - `script/script.js` is used by the homepage only.
 - A gallery photo needs only the `gallery-thumb` class, its `src` and a description. The enlarged view opens the same file.
 - Contact form submissions are sent through FormSubmit to the secretariat mailbox.
+- `assets/icons/` holds the icons shown when someone saves the site to a phone home screen. `site.webmanifest` tells Android which ones to use.
+- Partner event pages have a hidden "Event details for Google" block in the `<head>`. It must match the date and venue shown on the page.
 - `googlee7166ff0dcb6ce21.html` proves to Google Search Console who owns the site. Do not delete, rename or edit it, or access to Search Console is lost.
 
 | Pages | Files |
@@ -35,7 +37,7 @@ Records for the AIBotics Asia website, <https://www.aibotics.tech>.
 2. In its `<head>`, update the title, the description and every `og:` tag, and the page address in `canonical` and `og:url`.
 3. For the link preview, use `assets/social/aibotics.jpg`, or add a 1200-pixel-wide image to `assets/social/`.
 4. Add the page to `sitemap.xml`, and link to it from the menu or its year page.
-5. For a partner event, set the date and venue at the top. At the bottom, update the previous and next links, here and on the events either side.
+5. For a partner event, set the date and venue at the top. In the "Event details for Google" block, update the name, description, dates, venue, address, picture and page address. Leave the block out for online-only events or if the date is not confirmed. At the bottom, update the previous and next links, here and on the events either side.
 6. Keep covers to 1200 pixels wide and photos to 1600, saved as JPEG.
 
 ## Keeping the records

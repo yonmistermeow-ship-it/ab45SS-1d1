@@ -20,7 +20,7 @@ Questions for the site owner are in `NEEDED-FROM-DAD.md` (kept on the maintainer
 | C-1 | The homepage says "AIBotics 2023 will be a 2-day convention". | Replace with current text. | Waiting: new text |
 | C-2 | The IRE logo on the IRE 2025 cover comes from the corner of a conference photo, and the banquet stage shows different logos. | Confirm the logo. If it is wrong, replace it on `AIBotics2025_PE_Cover_IRE.jpg` and `assets/social/2025-ire.jpg`. | Waiting: confirmation |
 | C-3 | No 2026 or upcoming events are shown. | Add them once confirmed. | Waiting: event details |
-| C-9 | The BuildTech Asia 2025 page and card say 24 March 2025. The event's own poster says 18 to 20 March, and its slides date the forum 19 March. | Confirm the date, then correct both pages. | Waiting: confirmation |
+| C-9 | The BuildTech Asia 2025 page and card say 24 March 2025. The event's own poster says 18 to 20 March, and its slides date the forum 19 March. | Confirm the date, then correct both pages and add the event details for Google. | Waiting: confirmation |
 | C-10 | The BuildTech Asia 2025 gallery includes a 2024 graphic and two near-identical group photos. The ATxSG 2024 gallery includes a June 2023 photo. | Decide whether to keep them. | Waiting: decision |
 | C-11 | The Data Protection Notice ends with copyright and disclaimer text left over from the PDPC template. | Confirm it can be removed. | Waiting: confirmation |
 | C-15 | `aibotics-2025.html` and `aib-partner-2025-bta.html` show the same eight videos. | Consider one 2025 page that links to the four events. | Open |

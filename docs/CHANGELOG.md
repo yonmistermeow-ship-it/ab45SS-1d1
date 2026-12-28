@@ -8,6 +8,12 @@ Entries up to April 2026 were reconstructed from the Git history on 28 December 
 
 Nothing yet.
 
+## 28 December 2026, third update
+
+### Added
+- Event details for Google (name, date, venue and picture) on 11 partner event pages. BuildTech Asia 2025 is left out until its date is confirmed, and JST Science Agora 2023 because Google does not support online-only events.
+- Home-screen icons for iPhone and Android in `assets/icons/`, with `site.webmanifest`, on every page.
+
 ## 28 December 2026, second update
 
 ### Added
